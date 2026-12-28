@@ -8,6 +8,14 @@
 ![ECharts](https://img.shields.io/badge/ECharts-5.5-aa344d?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
 
+## 业务场景
+
+**问题**：运营/数据大屏反复开发指标卡、趋势图、排行榜，口径不一、环比算法各写各的，图表在窗口缩放时还容易变形或内存泄漏。
+
+**方案**：Vue 3 + ECharts 组件库：指标卡（万/亿缩写、环比涨跌）、趋势图、排行榜、地图、关系图，统一指标接口约定与暗色大屏主题；useChart 统一处理初始化、响应式更新与销毁。
+
+**效果**：新大屏拼组件 + 对接口即可；与 spring-vue-starter 的指标接口有联调示例，格式化工具带单元测试。
+
 ## 为什么需要它
 
 数据大屏的重复劳动很集中：每个图表都要写初始化、resize、销毁，每个指标都要写格式化和环比。
