@@ -2,6 +2,8 @@
 
 > Vue 3 + ECharts 数据可视化组件封装：指标卡、趋势图、排行榜，配统一的指标接口约定，拿来就能拼数据大屏。
 
+![预览](docs/preview.svg)
+
 ![Vue](https://img.shields.io/badge/Vue-3.5-42b883?style=flat-square)
 ![ECharts](https://img.shields.io/badge/ECharts-5.5-aa344d?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
