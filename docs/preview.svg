@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <rect width="960" height="540" fill="#f8fafc"/>
+  <text x="40" y="52" font-family="'PingFang SC',sans-serif" font-size="24" font-weight="700" fill="#0f172a">data-viz-kit 示例大屏</text>
+  <g font-family="'PingFang SC',sans-serif">
+    <rect x="40" y="76" width="272" height="104" rx="12" fill="#0f172a"/>
+    <text x="64" y="108" font-size="14" fill="#94a3b8">今日访问量</text>
+    <text x="64" y="146" font-size="32" font-weight="700" fill="#e2e8f0">12.85万</text>
+    <text x="64" y="168" font-size="13" fill="#34d399">较上期 ↑ 14.5%</text>
+    <rect x="344" y="76" width="272" height="104" rx="12" fill="#0f172a"/>
+    <text x="368" y="108" font-size="14" fill="#94a3b8">活跃用户</text>
+    <text x="368" y="146" font-size="32" font-weight="700" fill="#e2e8f0">8,632</text>
+    <text x="368" y="168" font-size="13" fill="#f87171">较上期 ↓ 5.1%</text>
+    <rect x="648" y="76" width="272" height="104" rx="12" fill="#0f172a"/>
+    <text x="672" y="108" font-size="14" fill="#94a3b8">转化率</text>
+    <text x="672" y="146" font-size="32" font-weight="700" fill="#e2e8f0">4.6%</text>
+    <text x="672" y="168" font-size="13" fill="#34d399">较上期 ↑ 12.2%</text>
+  </g>
+  <rect x="40" y="204" width="560" height="296" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="64" y="238" font-family="'PingFang SC',sans-serif" font-size="16" font-weight="600" fill="#0f172a">近 7 日访问趋势</text>
+  <polyline points="80,430 150,400 220,412 290,398 360,318 430,300 540,322" fill="none" stroke="#38bdf8" stroke-width="3"/>
+  <polygon points="80,430 150,400 220,412 290,398 360,318 430,300 540,322 540,470 80,470" fill="#38bdf8" opacity="0.12"/>
+  <polyline points="80,452 150,436 220,442 290,430 360,386 430,374 540,382" fill="none" stroke="#818cf8" stroke-width="3"/>
+  <g font-family="'PingFang SC',sans-serif" font-size="12" fill="#64748b">
+    <text x="72" y="492">周一</text><text x="142" y="492">周二</text><text x="212" y="492">周三</text><text x="282" y="492">周四</text><text x="352" y="492">周五</text><text x="422" y="492">周六</text><text x="532" y="492">周日</text>
+  </g>
+  <rect x="624" y="204" width="296" height="296" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="648" y="238" font-family="'PingFang SC',sans-serif" font-size="16" font-weight="600" fill="#0f172a">热门页面 Top 5</text>
+  <g font-family="'PingFang SC',sans-serif" font-size="13" fill="#334155">
+    <text x="648" y="282">首页</text><rect x="716" y="268" width="168" height="16" rx="4" fill="#38bdf8"/>
+    <text x="648" y="326">项目列表</text><rect x="716" y="312" width="118" height="16" rx="4" fill="#38bdf8"/>
+    <text x="648" y="370">文档</text><rect x="716" y="356" width="98" height="16" rx="4" fill="#38bdf8"/>
+    <text x="648" y="414">博客</text><rect x="716" y="400" width="70" height="16" rx="4" fill="#38bdf8"/>
+    <text x="648" y="458">关于</text><rect x="716" y="444" width="27" height="16" rx="4" fill="#38bdf8"/>
+  </g>
+</svg>
