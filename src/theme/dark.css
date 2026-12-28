@@ -1,0 +1,13 @@
+/* 暗色大屏主题：深空蓝底 + 青蓝主色 + 语义色，配色规范见 README */
+:root[data-theme='dark'] {
+  --viz-bg: #0b1220;
+  --viz-panel: #111a2e;
+  --viz-border: #1e2a44;
+  --viz-text: #e2e8f0;
+  --viz-muted: #94a3b8;
+  --viz-primary: #38bdf8;
+  --viz-success: #34d399;
+  --viz-danger: #f87171;
+  --viz-warning: #fbbf24;
+}
+[data-theme='dark'] body { background: var(--viz-bg); color: var(--viz-text); }
